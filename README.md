@@ -1,40 +1,37 @@
-# berita — osu!ness news content
+# Berita osu!ness
 
-This repository is the Markdown content source for the Sunset `/news` pages.
-Sunset reads individual `.md` files directly from the `news/` directory on the
-`main` branch and refreshes the listing and article data about once a minute.
-There is no folder-per-article or `index.md` convention.
+Isi halaman `/news` dan kartu berita di beranda. Website membaca repo ini langsung dari
+branch `main`, jadi berita baru tampil beberapa menit setelah di-push, tanpa build ulang.
 
-## Add an article
+## Struktur
 
-Create a uniquely named Markdown file such as
-`news/2026-12-18-winter-event.md`:
-
-```markdown
----
-title: Winter event begins
-date: 2026-12-18
-category: Events
-tags: [event, winter]
-banner: winter-event.jpg
-preview: A short description shown on the news listing.
----
-
-Write the full article in Markdown.
-
-## Details
-
-Use headings, links, lists, and emphasis as needed.
+```
+news/       satu file .md untuk satu berita
+banners/    gambar banner, namanya sama dengan nama berita
+TEMPLATE.md contoh isi, salin dari sini
 ```
 
-`title` and `date` are required. `category`, `tags`, `banner`, and `preview`
-are optional. Tags use a single-line inline list. A banner may be an absolute
-image URL or a filename under the repository's `banners/` directory; relative
-filenames are resolved through GitHub's raw-content URL. Without a banner,
-Sunset displays its fallback image.
+## Menambah berita
 
-The filename without `.md` becomes the article slug. Keep it unique and use
-letters, numbers, underscores, or hyphens. Use an ISO `YYYY-MM-DD` date so
-articles sort chronologically. After merging or pushing to `main`, the article
-appears when the website's cached content refreshes; no website rebuild is
-required.
+1. Salin `TEMPLATE.md` ke `news/TAHUN-BULAN-TANGGAL-judul-singkat.md`,
+   misalnya `news/2026-12-31-event-tahun-baru.md`.
+2. Simpan banner di `banners/2026-12-31-event-tahun-baru.webp`
+   (rasio 3579 x 710, WebP atau JPG, sebaiknya di bawah 500 KB).
+3. Isi bagian atas file, tulis beritanya, lalu push ke `main`.
+
+Nama file tanpa `.md` menjadi alamat berita (`/news/2026-12-31-event-tahun-baru`). Pakai huruf,
+angka, dan tanda hubung saja, dan jangan diganti setelah terbit supaya tautan lama tetap jalan.
+
+## Bagian atas file
+
+| Kolom | Wajib | Isi |
+|---|---|---|
+| `title` | ya | Judul berita |
+| `date` | ya | `TAHUN-BULAN-TANGGAL`, menentukan urutan berita |
+| `category` | tidak | Misalnya `Pengumuman`, `Pembaruan`, `Event`. Bawaan: `Berita` |
+| `tags` | tidak | Satu baris, misalnya `[pp, rework]` |
+| `banner` | tidak | Nama file di `banners/`. Tanpa ini dipakai gambar bawaan |
+| `preview` | tidak | Ringkasan satu kalimat. Tanpa ini dipakai baris pertama berita |
+
+Beranda menampilkan 4 berita terbaru, sisanya ada di halaman `/news`. Judul utama diambil dari
+`title`, jadi mulai isi berita dari `##`.
