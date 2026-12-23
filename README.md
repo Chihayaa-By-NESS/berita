@@ -1,6 +1,6 @@
 # Berita osu!ness
 
-Isi halaman `/news` dan kartu berita di beranda. Website membaca repo ini langsung dari
+Isi halaman `/info` dan kartu berita di beranda. Website membaca repo ini langsung dari
 branch `main`, jadi berita baru tampil beberapa menit setelah di-push, tanpa build ulang.
 
 ## Struktur
@@ -33,5 +33,5 @@ angka, dan tanda hubung saja, dan jangan diganti setelah terbit supaya tautan la
 | `banner` | tidak | Nama file di `banners/`. Tanpa ini dipakai gambar bawaan |
 | `preview` | tidak | Ringkasan satu kalimat. Tanpa ini dipakai baris pertama berita |
 
-Beranda menampilkan 4 berita terbaru, sisanya ada di halaman `/news`. Judul utama diambil dari
+Beranda menampilkan 4 berita terbaru, sisanya ada di halaman `/info`. Judul utama diambil dari
 `title`, jadi mulai isi berita dari `##`.
