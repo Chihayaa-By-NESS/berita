@@ -79,7 +79,6 @@ Kalian juga boleh menulis alasan kenapa map itu pantas di-nominate.
 Map tidak lagi langsung menjadi Ranked atau Loved. Nominator sekarang memilih salah satu jalur ini:
 
 - **Qualified → Ranked**
-- **Qualified → Loved**
 
 Nominator juga menentukan berapa lama map berstatus Qualified, dari **1 sampai 30 hari**. Setelah waktunya habis, statusnya berubah otomatis.
 
