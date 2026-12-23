@@ -16,7 +16,7 @@ Halo semuanya! 🎉 Ini **NESS Update**, kumpulan fitur baru dan perbaikan yang 
 - ⏳ **Sistem Qualified** sebelum map menjadi Ranked atau Loved
 - 🎨 **Profil baru** yang bisa kalian atur sendiri
 - 🪙 **NESS Coin, Shop, dan kode redeem**
-- 💜 **osu!supporter** lewat coin, donasi, atau mengundang teman
+- 💜 **ness!supporter** lewat coin, donasi, atau mengundang teman
 - 💬 **Chat dan pesan pribadi** di website
 - 🟦 **Status online di browser**
 - 🚨 **Laporkan pemain** langsung dari website
@@ -36,7 +36,7 @@ Mapper sekarang bisa mengunggah map buatannya sendiri ke osu!ness lewat editor o
 **Jumlah slot map Pending dan WIP:**
 
 - Pemain biasa: **2 map**
-- osu!supporter: **6 map**
+- ness!supporter: **6 map**
 
 ### Kapan map masuk Graveyard?
 
@@ -93,7 +93,7 @@ Masa Qualified memberi waktu untuk menemukan masalah sebelum map benar-benar Ran
 - **Aktivitas terbaru:** peringkat baru, medali, dan upload map kalian tampil di profil
 - **Replay paling banyak ditonton:** lihat replay mana yang paling disukai pemain lain
 - **Daftar medali lengkap** seperti di osu!
-- **Warna profil dan warna nama** khusus untuk osu!supporter
+- **Warna profil dan warna nama** khusus untuk ness!supporter
 
 > Contoh: seorang mapper bisa menaruh bagian Beatmap paling atas, sedangkan pemburu pp bisa menaruh Skor Terbaik lebih dulu.
 
@@ -109,22 +109,22 @@ Sekarang teman kalian bisa tahu kalau kalian sedang membuka website, walaupun os
 
 Login ke game setiap hari dan kumpulkan **NESS Coin**! Hadiah harian direset setiap pukul **00:00 WIB**. Coin bisa ditukar di [Shop](/shop):
 
-- **osu!supporter 1 bulan:** 45 coin
+- **ness!supporter 1 bulan:** 45 coin
 - **Ganti nama 1x:** 15 coin
 
-Admin kadang juga membagikan **kode redeem** berisi coin atau osu!supporter. Masukkan kodenya di halaman Shop. Setiap kode hanya bisa dipakai sekali per akun.
+Admin kadang juga membagikan **kode redeem** berisi coin atau ness!supporter. Masukkan kodenya di halaman [Redeem Kode](/redeem), yang bisa dibuka dari menu profil. Setiap kode hanya bisa dipakai sekali per akun.
 
-## 7. Tiga cara mendapatkan osu!supporter
+## 7. Tiga cara mendapatkan ness!supporter
 
 - **NESS Coin:** tukarkan 45 coin untuk 1 bulan
 - **Donasi:** Rp10.000 lewat QRIS untuk 1 bulan, lalu kirim buktinya ke dev atau staff di Discord
 - **Undang teman:** dapat **1 minggu** untuk setiap pemain baru
 
-> Contoh: kalian mengundang 4 teman. Kalau keempatnya mendaftar lewat link kalian dan masing-masing bermain minimal 5 kali dalam 30 hari, kalian mendapat 4 minggu osu!supporter.
+> Contoh: kalian mengundang 4 teman. Kalau keempatnya mendaftar lewat link kalian dan masing-masing bermain minimal 5 kali dalam 30 hari, kalian mendapat 4 minggu ness!supporter.
 
-Link undangan ada di halaman Shop. Akun kedua milik sendiri tidak dihitung, ya! 😉
+Link undangan ada di halaman [Undang Teman](/invite), yang bisa dibuka dari menu profil. Akun kedua milik sendiri tidak dihitung, ya! 😉
 
-**Yang didapat osu!supporter:** badge khusus, warna profil dan nama, avatar dan banner GIF, bebas ganti nama, 6 slot beatmap, dan ganti bendera lagi.
+**Yang didapat ness!supporter:** badge khusus, warna profil dan nama, avatar dan banner GIF, bebas ganti nama, 6 slot beatmap, dan ganti bendera lagi.
 
 ## 8. Chat dan pesan pribadi di website
 
