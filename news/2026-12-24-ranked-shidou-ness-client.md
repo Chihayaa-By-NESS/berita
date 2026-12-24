@@ -1,5 +1,5 @@
 ---
-title: NESS Update!!! — Ranked Mode, Shidou si Pemain AI, dan NESS Client
+title: NESS Update!!! — Ranked Mode, Shidou AI, dan NESS Client
 date: 2026-12-24
 category: Pembaruan
 tags: [update, ranked, nlo, shidou, client, launcher, nomination, medali]
