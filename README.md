@@ -19,6 +19,9 @@ TEMPLATE.md contoh isi, salin dari sini
    (rasio 3579 x 710, WebP atau JPG, sebaiknya di bawah 500 KB).
 3. Isi bagian atas file, tulis beritanya, lalu push ke `main`.
 
+Setiap update punya halaman baru dengan judul dan banner sendiri. Jangan menambahkan update baru
+ke berita yang sudah terbit, dan jangan memakai ulang banner lama.
+
 Nama file tanpa `.md` menjadi alamat berita (`/news/2026-12-31-event-tahun-baru`). Pakai huruf,
 angka, dan tanda hubung saja, dan jangan diganti setelah terbit supaya tautan lama tetap jalan.
 

@@ -1,9 +1,9 @@
 ---
-title: NESS Update!!! — Ranked Mode, Shidou si Pemain AI, dan NESS Client
+title: Ranked Mode, Shidou si Pemain AI, dan NESS Client
 date: 2026-12-24
 category: Pembaruan
 tags: [update, ranked, nlo, shidou, client, launcher, nomination, medali]
-banner: 2026-12-23-ness-update.webp
+banner: 2026-12-24-ranked-shidou-ness-client.webp
 preview: Adu skill di Ranked Mode dan naikkan NLO kalian, tantang Shidou si pemain AI yang belajar osu! dari nol, dan main tanpa ribet lewat NESS Client. Ini penjelasan lengkapnya.
 ---
 
