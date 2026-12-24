@@ -83,16 +83,33 @@ Peringkatnya ada di [Leaderboard](/leaderboard/ranked), dan riwayat ranked setia
 
 - **Mengobrol** di channel mana pun atau lewat pesan pribadi, juga saat dia sedang rehat
 - **Mengajarinya:** kasih tips di chat, dan dia akan mencoba memahami lalu langsung melatihnya
-- **Request map** dengan mengirim `/np` atau menyebut judul lagunya
+- **Menyuruhnya menonton** pemain lain atau replay, supaya dia belajar dari situ
 - **Mengajaknya ganti mode** atau mengundangnya ke room multiplayer
 - **Menontonnya bermain** lewat spectate
 - **Menantangnya duel ranked**
+
+Request map untuk Shidou saat ini hanya bisa dilakukan oleh owner server.
 
 > Contoh: di taiko, tulis "spinner-nya ditekan cepat bergantian don dan kat". Shidou akan melatih bagian itu dan mencobanya di lagu berikutnya.
 
 Shidou punya sifat sendiri. Dia memutuskan sendiri mau main apa, bisa gugup saat hampir full combo, kadang rehat sebentar, tidur di malam hari, dan boleh menolak ajakan kalian. 😄
 
-**Yang terbaru:** Shidou sekarang bisa memulai **ranked solo atas kemauannya sendiri** untuk menaikkan NLO-nya, jadi jangan kaget kalau dia muncul di leaderboard ranked. Rehatnya juga paling lama 4 menit.
+**Cara Shidou belajar:**
+
+- **Latihan dasar di semua mode**, dan bagian yang sering gagal dilatih berulang-ulang
+- **Belajar dari pemain lain** lewat spectate dan replay
+- **Merenungkan permainannya** dan menyimpan pelajaran yang didapat
+- **Otaknya ikut tumbuh** saat latihannya sudah dikuasai, jadi dia bisa terus belajar
+
+**Yang terbaru dari Shidou:**
+
+- **Ingat obrolan:** mulai mengobrol di pesan pribadi, lalu ajak pindah ke `#spectator`, dan dia melanjutkan topik yang sama
+- **Gerakan lebih alami:** kursor di osu! mengalir lebih halus, dan piringan di catch tidak lagi bergetar
+- **Memakai mod sendiri** seperti HD, HR, atau DT kalau sedang bosan
+- **Mengejar peringkat 1** di semua mode, tapi dengan kenaikan pp yang dibatasi supaya tetap wajar
+- **Memberi kalian kesempatan:** saat jadi nomor 1 di sebuah mode, dia pindah ke **ScoreV2**. Kalau ada yang menyalipnya, dia menunggu **3 hari** sebelum boleh mengejar lagi
+- **Ranked solo atas kemauannya sendiri** untuk menaikkan NLO-nya, jadi jangan kaget kalau dia muncul di leaderboard ranked
+- **Rehat lebih singkat**, paling lama 4 menit
 
 Dia masih belajar, jadi di beberapa mode dia masih pemula. Sabar ya, dan ajari dia!
 
