@@ -1,10 +1,10 @@
 ---
-title: NESS Update!!! — Render Video Replay, Perkembangan ness!lagzer, Leaderboard Bancho & Fitur Bot Baru
+title: "NESS Update!!! — Render Video Replay, Perkembangan ness!lagzer, Leaderboard Bancho & Fitur Bot Baru"
 date: 2026-12-29
 category: Pembaruan
 tags: [update, lagzer, lazer, render, danser, supporter, discord, bugfix]
 banner: 2026-12-29-ness-update-render-lagzer.webp
-preview: Update besar akhir tahun: render video replay langsung dari Discord, perkembangan pesat ness!lagzer (cross-spectate, medal, mod Classic), leaderboard Bancho untuk supporter, serta berbagai perbaikan bug penting.
+preview: "Update besar akhir tahun: render video replay langsung dari Discord, perkembangan pesat ness!lagzer (cross-spectate, medal, mod Classic), leaderboard Bancho untuk supporter, serta berbagai perbaikan bug penting."
 ---
 
 Halo semuanya! ✨ Menjelang pergantian tahun, osu!ness kembali membawa serangkaian pembaruan besar mulai dari fitur **render video replay**, perkembangan pesat **ness!lagzer**, integrasi Discord yang makin lengkap, hingga berbagai perbaikan bug penting. Berikut penjelasan lengkapnya!
