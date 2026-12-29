@@ -3,7 +3,7 @@ title: "Badge STAFF CONTRIBUTOR: Untuk Staff yang Rajin Membantu"
 date: 2026-12-30
 category: Pengumuman
 tags: [badge, staff, komunitas]
-banner: staffcontri.webp
+banner: staff-contributor.webp
 preview: "Kenalan dengan badge STAFF CONTRIBUTOR, penghargaan untuk staff yang berguna, rajin membantu, dan bekerja untuk osu!ness."
 ---
 

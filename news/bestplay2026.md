@@ -3,7 +3,7 @@ title: "Badge Pemain Paling Rajin Akhir Tahun 2026"
 date: 2026-12-30
 category: Pengumuman
 tags: [badge, akhir-tahun, komunitas]
-banner: bestplay2026.webp
+banner: best-player-26.webp
 preview: "Kenalan dengan badge most diligent player at the end of the year, hadiah untuk pemain yang rajin bermain dan ikut meramaikan osu!ness di akhir tahun 2026."
 ---
 
