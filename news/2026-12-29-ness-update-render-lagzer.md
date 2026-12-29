@@ -14,7 +14,7 @@ Halo semuanya! ✨ Menjelang pergantian tahun, osu!ness kembali membawa serangka
 - 🎬 **Render Video Replay** langsung lewat Discord bot dengan 120 FPS, pilihan skin, resolusi, dan dua server render
 - 🚀 **Update & Perkembangan ness!lagzer:** cross-spectate dengan osu!stable, medal, mod Classic, screenshot, dan seasonal background
 - 🏆 **Leaderboard & Replay Bancho** di dalam game sebagai perk baru **ness!supporter**
-- 🤖 **Fitur Bot Discord Baru:** `/selfrole`, `/proposal`, linking akun di dalam game, dan peningkatan command `rs`
+- 🤖 **Fitur Bot Discord Baru:** linking akun di dalam game, prefix `;` / `,.`, dan peningkatan command `rs`
 - 🎁 **Website & Ekonomi:** bisa belikan `ness!supporter` untuk teman, Super Mode terbuka untuk publik, dan hadiah harian lebih tinggi
 - 🛠️ **Perbaikan Bug:** komentar beatmap, penyimpanan skor bersamaan, toleransi spectate, dan stabilitas server
 
@@ -55,11 +55,8 @@ Khusus untuk pemegang **ness!supporter**:
 ## 4. Pembaruan Bot Discord (Sunshine), Website & Shidou
 
 - **Linking Akun Discord di Dalam Game:** Tautkan akun Discord dan osu!ness dengan kode khusus yang hanya terlihat oleh kalian sendiri. Jika kode bermasalah, bot kini memberi tahu akun mana yang sedang aktif dipakai.
-- **Command Baru di Discord:**
-  - **`/selfrole`**: Ambil atau kelola role secara mandiri di server Discord.
-  - **`/proposal`**: Fitur pengajuan/proposal langsung lewat Discord.
-  - **Prefix Baru & `rs`:** Semua command kini juga mendukung prefix `;` dan `,.`, serta command `rs` sekarang menampilkan skor terakhir dari semua gamemode.
-  - **Tampilan Lebih Rapi:** Bot kini memakai emoji aplikasinya sendiri (tidak lagi muncul sebagai teks mentah) dan pesan status selalu memperbarui pesan yang sama.
+- **Prefix Baru & `rs`:** Semua command kini juga mendukung prefix `;` dan `,.`, serta command `rs` sekarang menampilkan skor terakhir dari semua gamemode.
+- **Tampilan Lebih Rapi:** Bot kini memakai emoji aplikasinya sendiri (tidak lagi muncul sebagai teks mentah) dan pesan status selalu memperbarui pesan yang sama.
 - **Website & Ekonomi:**
   - Sekarang kalian bisa **membelikan `ness!supporter` untuk pemain lain** (harga supporter disesuaikan menjadi **50 NESS Coin**, diimbangi dengan hadiah harian yang lebih tinggi).
   - **Super Mode** kini terbuka untuk publik, ditambah tab **Ranked Mode** di halaman profil, serta tampilan `#channel` dan logo tim di chat.
