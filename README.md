@@ -6,7 +6,8 @@ branch `main`, jadi berita baru tampil beberapa menit setelah di-push, tanpa bui
 ## Struktur
 
 ```
-news/       satu file .md untuk satu berita
+news/       satu file .md untuk satu berita, dalam bahasa Indonesia
+news/en/    terjemahannya, nama file sama (juga de, es, fr, ja, ru, uk, zh-CN)
 banners/    gambar banner, namanya sama dengan nama berita
 TEMPLATE.md contoh isi, salin dari sini
 ```
@@ -21,6 +22,12 @@ TEMPLATE.md contoh isi, salin dari sini
 
 Setiap update punya halaman baru dengan judul dan banner sendiri. Jangan menambahkan update baru
 ke berita yang sudah terbit, dan jangan memakai ulang banner lama.
+
+### Terjemahan
+
+Simpan terjemahan di folder bahasanya dengan nama file yang sama. Bagian atasnya cukup `title`,
+`category`, dan `preview`; tanggal, tag, dan banner diambil dari berita aslinya. Kalau terjemahan
+belum ada, website memakai versi Inggris, lalu versi Indonesia. Jadi versi `en` paling penting.
 
 Nama file tanpa `.md` menjadi alamat berita (`/news/2026-12-31-event-tahun-baru`). Pakai huruf,
 angka, dan tanda hubung saja, dan jangan diganti setelah terbit supaya tautan lama tetap jalan.
