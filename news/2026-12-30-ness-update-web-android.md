@@ -3,7 +3,7 @@ title: "NESS Update!!! — Website untuk Semua, ness!lagzer Android, Wrapped 202
 date: 2026-12-30
 category: Pembaruan
 tags: [update, website, android, lagzer, wrapped, supporter, api, discord, bugfix]
-banner: 2026-12-30-ness-update-web-android.webp
+banner: 2026-12-30-update-public.webp
 preview: "Website kini bisa dibuka siapa saja di nees.my.id, ness!lagzer hadir di Android, ada Wrapped 2026, foto di samping profil, API key, halaman status, dan banyak perbaikan lainnya."
 ---
 
